@@ -1,0 +1,176 @@
+/* ---------- GLOBAL RESET ---------- */
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #d9d9d6 !important;  
+  background-image: none !important;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+h2, h3, h4 {
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+p, label, td, th {
+  font-size: 15px;
+}
+
+/* ---------- CARD ---------- */
+.card {
+  background: #ffffffcc;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  margin-bottom: 18px;
+  backdrop-filter: blur(5px);
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: #6d7c7a;
+  border: none;
+  color: white;
+}
+
+.btn-success {
+  background: #868f8d;
+  border: none;
+  color: white;
+}
+
+.btn-danger {
+  background: #515b57;
+  border: none;
+  color: white;
+}
+
+.btn-outline-primary {
+  border: 2px solid #6d7c7a;
+  background: transparent;
+  color: #6d7c7a;
+}
+
+.btn-outline-success {
+  border: 2px solid #868f8d;
+  background: transparent;
+  color: #868f8d;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+  opacity: .9;
+}
+
+/* ---------- INPUT FIELDS ---------- */
+input, select {
+  padding: 11px;
+  border-radius: 7px;
+  border: 1px solid #b8b8b3;
+  width: 100%;
+  font-size: 15px;
+  background: white;
+}
+
+input:focus, select:focus {
+  border-color: #6d7c7a;
+  outline: none;
+  box-shadow: 0 0 4px rgba(109,124,122,0.4);
+}
+
+/* ---------- TABLE DESIGN ---------- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.table th {
+  background: #6d7c7a;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.table td {
+  padding: 12px;
+  background: #f5f5f3;
+}
+
+.table tr:nth-child(even) td {
+  background: #ebebe8;
+}
+
+/* ---------- LANDING PAGE ---------- */
+#landing-text {
+  text-align: center;
+  padding: 60px 0;
+}
+
+#landing-text h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+/* ---------- LOGIN BUTTONS SIDE-BY-SIDE ---------- */
+.login-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.login-buttons .btn {
+  width: auto !important;
+  padding: 12px 22px;
+  font-size: 16px;
+}
+
+/* ---------- SELECTED STUDENT BOX ---------- */
+.selected-box {
+  background: white;
+  padding: 15px;
+  border-left: 6px solid #6d7c7a;
+  border-radius: 10px;
+  margin-top: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  background: white;
+  padding: 13px 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* ---------- SPACING HELPERS ---------- */
+.mt-2 { margin-top: 12px; }
+.mt-3 { margin-top: 18px; }
+.mt-4 { margin-top: 26px; }
+
+.mb-2 { margin-bottom: 12px; }
